@@ -83,8 +83,8 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 <h2>한국어</h2>
 <p class="meta">개발자: Dalpocket (달주머니)<br>
 문의: <a href="mailto:dalpocket.studio@gmail.com">dalpocket.studio@gmail.com</a><br>
-시행일: <time datetime="2026-11-21">2026-11-21</time> (2026년 11월 21일)<br>
-최종 업데이트: <time datetime="2026-11-21">2026-11-21</time> (2026년 11월 21일)</p>
+시행일: <time datetime="2026-12-08">2026-12-08</time> (2026년 12월 8일)<br>
+최종 업데이트: <time datetime="2026-12-08">2026-12-08</time> (2026년 12월 8일)</p>
 <p>Dalpocket(달주머니, 이하 "개발자")는 무료 안드로이드 게임 <strong>「K-POP 엔터: 아이돌 키우기」</strong>(패키지 이름 <code>com.dalpocket.kpop</code>, 이하 "앱")를 제공합니다. 이 방침은 이 앱이 정보를 어떻게 다루는지 설명합니다.</p>
 
 <h3>1. 계정과 이용자가 입력하는 정보</h3>
@@ -95,9 +95,20 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 <li>이용자가 이름, 이메일, 전화번호 등 개인정보를 입력하는 기능이 없습니다.</li>
 </ul>
 
-<h3>2. 광고 (Google AdMob 보상형 광고)</h3>
-<p>앱은 <strong>Google AdMob 보상형 광고만</strong> 표시합니다. 광고 콘텐츠 최대 등급은 <strong>G</strong>입니다. 앱의 대상은 <strong>13세 이상</strong>이며, 아동을 대상으로 하지 않습니다.</p>
-<p>광고는 <strong>Google Mobile Ads SDK</strong>를 통해 제공됩니다. 이 SDK를 통해 다음 정보가 Google에 의해 수집·처리될 수 있습니다.</p>
+<h3>2. 광고 (Unity Ads 및 Google AdMob)</h3>
+<p>앱은 <strong>Unity Ads를 주 광고 제공자</strong>로 사용해 보상형 광고와 전면 광고를 표시합니다. Unity Ads를 쓸 수 없을 때는 <strong>Google AdMob 보상형 광고를 보조</strong>로 표시합니다. 광고 콘텐츠 최대 등급은 <strong>G</strong>입니다. 앱의 대상은 <strong>13세 이상</strong>이며, 아동을 대상으로 하지 않습니다.</p>
+<p>주 광고는 <strong>Unity Ads SDK</strong>(버전 4.22.0)를 통해 제공됩니다. 이 SDK를 통해 Unity가 다음 정보를 수집·처리할 수 있습니다.</p>
+<ul>
+<li>광고 ID (advertising ID)</li>
+<li>IP 주소에서 추정한 대략적인 위치</li>
+<li>기기 및 앱 정보</li>
+<li>광고 상호작용</li>
+<li>진단 및 오류(크래시) 데이터</li>
+</ul>
+<p>Unity는 이 정보를 <strong>광고 게재, 측정, 부정 행위 방지</strong>를 위해 처리할 수 있습니다. 맞춤 광고를 제한하거나 광고 ID를 바꾸는 방법은 아래 3절을 참고하세요. Unity의 개인정보 안내는 아래를 참고하세요.</p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 게임 플레이어 및 앱 이용자 개인정보처리방침</a><br>
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/<wbr>legal/<wbr>game-player-and-app-user-privacy-policy</a></p>
+<p>보조 광고는 <strong>Google Mobile Ads SDK</strong>를 통해 제공됩니다. 이 SDK를 통해 다음 정보가 Google에 의해 수집·처리될 수 있습니다.</p>
 <ul>
 <li>광고 ID (advertising ID)</li>
 <li>앱 세트 ID (app set ID)</li>
@@ -144,7 +155,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 
 <h3>6. 아동</h3>
 <p>이 앱은 <strong>13세 미만 아동을 대상으로 하지 않습니다.</strong> 대상 이용자는 13세 이상입니다. 이용자가 개인정보를 입력하는 기능은 없으며, 광고 콘텐츠 최대 등급은 G입니다.</p>
-<p>13세 미만 아동의 이용과 관련한 보호자의 요청은 <a href="mailto:dalpocket.studio@gmail.com">dalpocket.studio@gmail.com</a>으로 보내 주세요. 기기에 저장된 로컬 데이터는 앱에서 <strong>설정 &gt; 처음부터 다시</strong>를 선택하거나 앱을 삭제하면 지워집니다. 광고를 위해 Google이 처리하는 정보는 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google 파트너 사이트 안내</a>에 설명되어 있습니다.</p>
+<p>13세 미만 아동의 이용과 관련한 보호자의 요청은 <a href="mailto:dalpocket.studio@gmail.com">dalpocket.studio@gmail.com</a>으로 보내 주세요. 기기에 저장된 로컬 데이터는 앱에서 <strong>설정 &gt; 처음부터 다시</strong>를 선택하거나 앱을 삭제하면 지워집니다. 광고를 위해 Google이 처리하는 정보는 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google 파트너 사이트 안내</a>에, Unity가 처리하는 정보는 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a>에 설명되어 있습니다.</p>
 
 <h3>7. 보관 및 삭제</h3>
 <ul>
@@ -152,6 +163,7 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 <li>이 로컬 데이터는 앱에서 <strong>설정 &gt; 처음부터 다시</strong>를 선택하거나, <strong>앱을 삭제(제거)</strong>하면 지울 수 있습니다.</li>
 <li>데이터에 관한 요청은 <a href="mailto:dalpocket.studio@gmail.com">dalpocket.studio@gmail.com</a>으로 보내 주세요. 개발자 이름은 Dalpocket (달주머니)입니다.</li>
 <li>Google Mobile Ads SDK를 통해 Google이 처리하는 광고 관련 정보의 보관과 삭제는 Google이 관리합니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google 파트너 사이트 안내</a>를 참고하세요.</li>
+<li>Unity Ads SDK를 통해 Unity가 처리하는 광고 관련 정보의 보관과 삭제는 Unity가 관리합니다. 자세한 내용은 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a>을 참고하세요.</li>
 </ul>
 
 <h3>8. 방침의 변경</h3>
@@ -166,8 +178,8 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:
 <h2>English</h2>
 <p class="meta">Developer: Dalpocket (달주머니)<br>
 Contact: <a href="mailto:dalpocket.studio@gmail.com">dalpocket.studio@gmail.com</a><br>
-Effective date: <time datetime="2026-11-21">2026-11-21</time> (November 21, 2026)<br>
-Last updated: <time datetime="2026-11-21">2026-11-21</time> (November 21, 2026)</p>
+Effective date: <time datetime="2026-12-08">2026-12-08</time> (December 8, 2026)<br>
+Last updated: <time datetime="2026-12-08">2026-12-08</time> (December 8, 2026)</p>
 <p>Dalpocket (달주머니, "we") offers the free Android game <strong>K-POP Enter: Idol Manager</strong> (「K-POP 엔터: 아이돌 키우기」, package name <code>com.dalpocket.kpop</code>, the "App"). This policy explains how the App handles information.</p>
 
 <h3>1. Accounts and information you enter</h3>
@@ -178,9 +190,20 @@ Last updated: <time datetime="2026-11-21">2026-11-21</time> (November 21, 2026)<
 <li>The App does not ask you to enter personal information such as your name, email address, or phone number.</li>
 </ul>
 
-<h3>2. Advertising (Google AdMob rewarded ads)</h3>
-<p>The App shows <strong>Google AdMob rewarded ads only</strong>. The maximum ad content rating is <strong>G</strong>. The App is for an audience of <strong>13 and older</strong> and is not directed at children.</p>
-<p>Ads are served through the <strong>Google Mobile Ads SDK</strong>. Through that SDK, Google may collect and process:</p>
+<h3>2. Advertising (Unity Ads and Google AdMob)</h3>
+<p>The App shows rewarded and interstitial ads primarily through <strong>Unity Ads</strong>. When Unity Ads is unavailable, the App falls back to <strong>Google AdMob rewarded ads</strong>. The maximum ad content rating is <strong>G</strong>. The App is for an audience of <strong>13 and older</strong> and is not directed at children.</p>
+<p>Primary ads are served through the <strong>Unity Ads SDK</strong> (version 4.22.0). Through that SDK, Unity may collect and process:</p>
+<ul>
+<li>the advertising ID</li>
+<li>approximate location derived from the IP address</li>
+<li>device and app information</li>
+<li>ad interactions</li>
+<li>diagnostic and crash data</li>
+</ul>
+<p>Unity may process this information for <strong>ad delivery, measurement, and fraud prevention</strong>. You can opt out of personalized ads through the device Advertising ID settings described in section 3. For Unity's privacy policy, see:</p>
+<p><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a><br>
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">https://unity.com/<wbr>legal/<wbr>game-player-and-app-user-privacy-policy</a></p>
+<p>Fallback ads are served through the <strong>Google Mobile Ads SDK</strong>. Through that SDK, Google may collect and process:</p>
 <ul>
 <li>the advertising ID</li>
 <li>the app set ID</li>
@@ -227,7 +250,7 @@ Last updated: <time datetime="2026-11-21">2026-11-21</time> (November 21, 2026)<
 
 <h3>6. Children</h3>
 <p>This App is <strong>not directed at children under 13.</strong> It is intended for people aged 13 and older. It does not ask users to enter personal information, and the maximum ad content rating is G.</p>
-<p>Parents or guardians who have a request about use by a child under 13 can email <a href="mailto:dalpocket.studio@gmail.com">dalpocket.studio@gmail.com</a>. Local data stored on the device can be erased in the App via <strong>Settings &gt; Start over</strong> (설정 &gt; 처음부터 다시), or by uninstalling the App. Information Google processes for advertising is described in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's partner-sites policy</a>.</p>
+<p>Parents or guardians who have a request about use by a child under 13 can email <a href="mailto:dalpocket.studio@gmail.com">dalpocket.studio@gmail.com</a>. Local data stored on the device can be erased in the App via <strong>Settings &gt; Start over</strong> (설정 &gt; 처음부터 다시), or by uninstalling the App. Information Google processes for advertising is described in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's partner-sites policy</a>. Information Unity processes for advertising is described in <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity's privacy policy</a>.</p>
 
 <h3>7. Retention and deletion</h3>
 <ul>
@@ -235,6 +258,7 @@ Last updated: <time datetime="2026-11-21">2026-11-21</time> (November 21, 2026)<
 <li>You can erase this local data in the App via <strong>Settings &gt; Start over</strong> (설정 &gt; 처음부터 다시), or by <strong>uninstalling</strong> the App.</li>
 <li>For data requests, email <a href="mailto:dalpocket.studio@gmail.com">dalpocket.studio@gmail.com</a>. The developer name is Dalpocket (달주머니).</li>
 <li>Retention and deletion of advertising information that Google processes through the Google Mobile Ads SDK are handled by Google. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google's partner-sites policy</a>.</li>
+<li>Retention and deletion of advertising information that Unity processes through the Unity Ads SDK are handled by Unity. See <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity's privacy policy</a>.</li>
 </ul>
 
 <h3>8. Changes to this policy</h3>
