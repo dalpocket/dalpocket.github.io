@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "events": [
+    {
+      "id": "open_2026_12",
+      "title_ko": "오픈 기념 선물!",
+      "title_en": "Launch Gift!",
+      "body_ko": "플레이해 주셔서 고마워요! 선물 코인을 받아 가세요!",
+      "body_en": "Thanks for playing! Here are your gift coins!",
+      "coins": 3000,
+      "start": "2026-12-01",
+      "end": ""
+    }
+  ],
+  "coupons": [
+    {
+      "code": "KPOP26",
+      "coins": 2000,
+      "title_ko": "쿠폰 선물!",
+      "title_en": "Coupon Gift!",
+      "start": "2026-12-01",
+      "end": ""
+    }
+  ]
+}
