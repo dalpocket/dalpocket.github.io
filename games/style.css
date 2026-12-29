@@ -9,11 +9,12 @@ h2{display:flex;gap:12px;align-items:center;margin:20px 0 14px;font-size:clamp(1
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(9px,1.6vw,22px)}
 .card{overflow:hidden;border:1px solid var(--line);border-radius:clamp(12px,1.6vw,24px);background:var(--panel)}.art{display:block;width:100%;aspect-ratio:5/4;object-fit:cover}
 .card h3{margin:0;padding:12px 8px;text-align:center;font-size:clamp(13px,1.9vw,24px);overflow-wrap:anywhere}
-.upcoming{grid-template-columns:1fr}.upcoming .art{aspect-ratio:4.6/1}
 .cta{display:block;width:max-content;margin:0 auto 12px;padding:7px 12px;color:var(--night);background:var(--gold);border-radius:20px;text-decoration:none}
-@media (max-width:700px),(orientation:portrait){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.upcoming{grid-template-columns:1fr}.upcoming .art{aspect-ratio:2.4/1}.hero img{min-height:130px}}
+@media (max-width:700px),(orientation:portrait){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero img{min-height:130px}}
 body[data-layout=landscape] .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 body[data-layout=portrait] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-body[data-layout] .upcoming{grid-template-columns:1fr}
-body[data-layout=portrait] main{max-width:850px}body[data-layout=portrait] .upcoming .art{aspect-ratio:2.4/1}
+body[data-layout=portrait] main{max-width:850px}
 .cta.soon{background:transparent;color:var(--gold);border:1px solid var(--line)}
+
+:is(.released,.upcoming) .card{display:flex;flex-direction:column}:is(.released,.upcoming) .card h3{word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance}:is(.released,.upcoming) .card .cta{margin-top:auto;}
+@media(min-width:701px) and (max-width:1400px){.card h3{font-size:clamp(13px,1.45vw,20px)}}

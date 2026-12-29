@@ -37,6 +37,43 @@ h1,h2,h3,p{margin-top:0}h2{font-family:Georgia,"Malgun Gothic",serif;font-weight
 .footer a{color:#dfc69b}.star{color:var(--gold)}
 @media(max-width:760px){.nav{padding:15px 5%}.wordmark{font-size:12px}nav{gap:12px;font-size:9px}.hero{min-height:480px;background-size:auto 100%;background-position:center}.hero-caption{bottom:6%;font-size:8px;letter-spacing:.15em}.section{padding:76px 7%}.cards{grid-template-columns:1fr;gap:13px;margin-top:36px}.card{min-height:220px}.card h3{margin-top:22px}.footer{display:block;text-align:center}.footer div+div{margin-top:8px}.lead{font-size:15px}}
 @media(max-width:390px){nav{gap:8px;font-size:8px}.wordmark{letter-spacing:.08em}}
+
+.game-card{padding:0;display:flex;flex-direction:column;min-height:0;text-align:left}
+.game-card:before{display:none}
+.game-art{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-bottom:1px solid var(--line)}
+.game-body{padding:25px 23px 22px;display:flex;flex-direction:column;flex:1}
+.game-card h3{font-size:21px;line-height:1.4;margin:10px 0 10px;word-break:keep-all;overflow-wrap:anywhere}
+.game-card p{word-break:keep-all}
+.game-heading{display:flex;align-items:center;gap:18px;font-family:Georgia,"Malgun Gothic",serif;font-size:25px;font-weight:400;color:var(--gold);margin:58px 0 22px}
+.game-heading:after{content:"";height:1px;background:var(--line);flex:1}
+.game-cards{margin-top:0}
+.game-actions{margin-top:auto;padding-top:22px;display:flex;flex-direction:column;align-items:stretch;gap:10px}
+.game-link{display:block;text-align:center;border:1px solid var(--gold);padding:10px 12px;color:var(--navy);background:var(--gold);font-size:13px;font-weight:700;transition:.2s}
+a.game-link:hover{background:transparent;color:var(--gold)}
+.game-link.soon{background:transparent;color:var(--gold);font-weight:400}
+.game-privacy{align-self:center;color:var(--muted);font-size:11px;text-decoration:underline;text-underline-offset:4px}
+.game-privacy:hover,.privacy-links a:hover{color:var(--gold)}
+.more-games{margin-top:54px}
+.privacy-links{max-width:1320px;margin:auto;padding:30px 6%;border-top:0;display:flex;flex-wrap:wrap;gap:8px 20px;color:#9aaec9;font-size:11px}
+.privacy-links strong{color:var(--gold);font-weight:400;width:100%}
+.privacy-links a{color:#c8d2e2}
+@media(max-width:760px){
+.game-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.game-body{padding:14px 11px 13px}
+.game-card .num{font-size:9px;letter-spacing:.12em}
+.game-card h3{font-size:16px;margin:6px 0 7px}
+.game-card p{font-size:12px;line-height:1.6}
+.game-heading{font-size:21px;margin:40px 0 16px}
+.game-actions{padding-top:14px;gap:9px}
+.game-link{font-size:11px;padding:9px 4px}
+.game-privacy{font-size:10px}
+.more-games{margin-top:36px}
+.privacy-links{padding:0 7% 20px;justify-content:center;text-align:center;gap:10px 15px}
+.footer{padding-bottom:20px}
+}
+.games .lead{word-break:keep-all;text-wrap:balance}
+.privacy-links a{white-space:nowrap}
+@media(min-width:761px){.game-card h3{font-size:clamp(17px,1.65vw,20px)}}
 </style>
 </head>
 <body>
@@ -44,13 +81,25 @@ h1,h2,h3,p{margin-top:0}h2{font-family:Georgia,"Malgun Gothic",serif;font-weight
 <main>
 <section class="hero" id="home" aria-label="DALPOCKET GAMES: Different Worlds, Endless Play"><div class="hero-caption">✦ &nbsp; IMAGINE · EXPLORE · PLAY &nbsp; ✦</div></section>
 <section class="about center" id="about"><div class="section"><div class="eyebrow">WELCOME TO DALPOCKET</div><h2>Small Studio.<br>Boundless Worlds.</h2><div class="divider"></div><p class="lead">달주머니는 새로운 이야기와 즐거운 플레이를 만드는 인디 게임 스튜디오입니다.<br>작은 아이디어에서 시작해, 오래 기억될 다양한 세계를 만들어갑니다.</p></div></section>
-<section class="games" id="games"><div class="section"><div class="center"><div class="eyebrow">OUR WORLDS</div><h2>Different Worlds,<br>Endless Play.</h2><p class="lead">취향도, 장르도 다른 게임들. 다음에 만날 세계를 기대해 주세요.</p></div>
-<div class="cards">
-<article class="card"><div class="num">01 / FANTASY</div><h3>Fantasy & Dress-up</h3><p>상상 속의 세계를 꾸미고, 나만의 이야기를 완성하는 즐거움.</p><span class="tag">COMING SOON</span></article>
-<article class="card"><div class="num">02 / ADVENTURE</div><h3>Survival & Adventure</h3><p>탐험하고 발견하며, 매 순간 새로운 선택을 만드는 플레이.</p><span class="tag">IN DEVELOPMENT</span></article>
-<article class="card"><div class="num">03 / CASUAL</div><h3>Casual & Puzzle</h3><p>가볍게 시작해 오래 즐길 수 있는 작은 재미와 몰입.</p><span class="tag">IN DEVELOPMENT</span></article>
-</div></div></section>
+<section class="games" id="games"><div class="section"><div class="center"><div class="eyebrow">OUR WORLDS</div><h2>Different Worlds,<br>Endless Play.</h2><p class="lead">취향도, 장르도 다른 달주머니의 게임들.<br>지금 플레이하고, 새로운 세계도 만나 보세요.</p></div>
+<h3 class="game-heading">지금 플레이</h3>
+<div class="cards game-cards">
+<article class="card game-card"><img class="game-art" src="games/assets/malang-crunch.webp" alt="" width="1200" height="975"><div class="game-body"><div class="num">01 / CASUAL</div><h3>말랑크런치</h3><p>꾹꾹 주무르고 쭉쭉 늘리며 즐기는 말랑 슬라임 ASMR.</p><div class="game-actions"><a class="game-link" href="https://play.google.com/store/apps/details?id=com.sei.malangcrunch" target="_blank" rel="noopener noreferrer" aria-label="말랑크런치 Google Play에서 보기">Google Play에서 보기 ↗</a><a class="game-privacy" href="malang-crunch/privacy/" aria-label="말랑크런치 개인정보처리방침">개인정보처리방침</a></div></div></article>
+<article class="card game-card"><img class="game-art" src="games/assets/midnight-tiara.webp" alt="" width="1200" height="975"><div class="game-body"><div class="num">02 / DRESS-UP</div><h3>자정의 티아라</h3><p>아리아와 함께 드레스, 헤어, 메이크업으로 준비하는 자정의 무도회.</p><div class="game-actions"><a class="game-link" href="https://play.google.com/store/apps/details?id=com.midnighttiara.game" target="_blank" rel="noopener noreferrer" aria-label="자정의 티아라 Google Play에서 보기">Google Play에서 보기 ↗</a><a class="game-privacy" href="midnight-tiara/privacy/" aria-label="자정의 티아라 개인정보처리방침">개인정보처리방침</a></div></div></article>
+<article class="card game-card"><img class="game-art" src="games/assets/moonlight-atelier.webp" alt="" width="1200" height="975"><div class="game-body"><div class="num">03 / DRESS-UP</div><h3>문라이트 아틀리에</h3><p>드레스와 헤어를 고르고 색칠하며 즐기는 나만의 달빛 옷장.</p><div class="game-actions"><a class="game-link" href="https://play.google.com/store/apps/details?id=com.dalpocket.moonlightatelier" target="_blank" rel="noopener noreferrer" aria-label="문라이트 아틀리에 Google Play에서 보기">Google Play에서 보기 ↗</a><a class="game-privacy" href="moonlight-atelier/privacy/" aria-label="문라이트 아틀리에 개인정보처리방침">개인정보처리방침</a></div></div></article>
+<article class="card game-card"><img class="game-art" src="games/assets/moon-fairy-waltz.webp" alt="" width="1200" height="975"><div class="game-body"><div class="num">04 / FANTASY</div><h3>문 페어리 왈츠</h3><p>드레스, 헤어, 날개로 나만의 요정을 꾸미는 코디 게임.</p><div class="game-actions"><a class="game-link" href="https://play.google.com/store/apps/details?id=com.dalpocket.fairycloset" target="_blank" rel="noopener noreferrer" aria-label="문 페어리 왈츠 Google Play에서 보기">Google Play에서 보기 ↗</a><a class="game-privacy" href="moon-fairy-waltz/privacy/" aria-label="문 페어리 왈츠 개인정보처리방침">개인정보처리방침</a></div></div></article>
+<article class="card game-card"><img class="game-art" src="games/assets/nyamnyam-animals-card.webp" alt="" width="1200" height="975"><div class="game-body"><div class="num">05 / CASUAL</div><h3>달콤 냠냠 애니멀</h3><p>귀여운 동물 친구들과 함께 달콤한 디저트를 만드는 요리 게임.</p><div class="game-actions"><a class="game-link" href="https://play.google.com/store/apps/details?id=com.dalcom.nyamnyam" target="_blank" rel="noopener noreferrer" aria-label="달콤 냠냠 애니멀 Google Play에서 보기">Google Play에서 보기 ↗</a><a class="game-privacy" href="dalcom-nyamnyam/privacy/" aria-label="달콤 냠냠 애니멀 개인정보처리방침">개인정보처리방침</a></div></div></article>
+<article class="card game-card"><img class="game-art" src="games/assets/kpop-beat-guardians.webp" alt="" width="1200" height="975"><div class="game-body"><div class="num">06 / RHYTHM</div><h3>케이팝 아이돌: 비트 가디언즈</h3><p>아이돌을 꾸미고 리듬에 맞춰 노래로 도시를 되찾는 리듬 육성 게임.</p><div class="game-actions"><a class="game-link" href="https://play.google.com/store/apps/details?id=com.dalpocket.kpop" target="_blank" rel="noopener noreferrer" aria-label="케이팝 아이돌: 비트 가디언즈 Google Play에서 보기">Google Play에서 보기 ↗</a><a class="game-privacy" href="kpop/privacy/" aria-label="케이팝 아이돌: 비트 가디언즈 개인정보처리방침">개인정보처리방침</a></div></div></article>
+</div>
+<div id="upcoming"><h3 class="game-heading">출시 예정</h3>
+<div class="cards game-cards">
+<article class="card game-card"><img class="game-art" src="games/assets/dokkaebi-han.webp" alt="" width="1200" height="975"><div class="game-body"><div class="num">COMING SOON</div><h3>도깨비: 한(恨)</h3><div class="game-actions"><span class="game-link soon">곧 만나요</span></div></div></article>
+<article class="card game-card"><img class="game-art" src="games/assets/moonlight-cat-pawnshop.webp" alt="" width="1200" height="975"><div class="game-body"><div class="num">COMING SOON</div><h3>달빛 고양이 전당포</h3><div class="game-actions"><span class="game-link soon">곧 만나요</span></div></div></article>
+</div></div>
+<div class="center"><a class="cta more-games" href="games/">달주머니 게임 모아보기 ↗</a></div>
+</div></section>
 <section class="contact center" id="contact"><div class="section"><div class="eyebrow">STAY CONNECTED</div><h2>Let's Keep Playing.</h2><p class="lead">새로운 게임 소식과 스튜디오의 이야기는 공식 채널에서 만나요.</p><a class="cta" href="https://www.youtube.com/@DalPocket" target="_blank" rel="noopener noreferrer">VISIT OUR YOUTUBE ↗</a><p style="margin:32px 0 0;color:#b9c5d7;font-size:13px">Business inquiries · <a href="mailto:dalpocket.studio@gmail.com" style="color:var(--gold)">dalpocket.studio@gmail.com</a></p></div></section>
 </main>
-<footer class="footer"><div>© 2026 DALPOCKET GAMES. All rights reserved.</div><div><span class="star">✦</span> DIFFERENT WORLDS, ENDLESS PLAY. &nbsp; · &nbsp; <a href="terms.html">이용약관 / TERMS</a> &nbsp; · &nbsp; <a href="kpop/privacy/">K-POP 엔터 개인정보처리방침 / PRIVACY</a> &nbsp; · &nbsp; <a href="https://www.youtube.com/@DalPocket" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a></div></footer>
+<footer class="footer"><div>© 2026 DALPOCKET GAMES. All rights reserved.</div><div><span class="star">✦</span> DIFFERENT WORLDS, ENDLESS PLAY. &nbsp; · &nbsp; <a href="terms.html">이용약관 / TERMS</a> &nbsp; · &nbsp; <a href="#privacy">개인정보처리방침 / PRIVACY</a> &nbsp; · &nbsp; <a href="https://www.youtube.com/@DalPocket" target="_blank" rel="noopener noreferrer">YOUTUBE ↗</a></div></footer>
+<nav class="privacy-links" id="privacy" aria-label="게임별 개인정보처리방침"><strong>게임별 개인정보처리방침 / PRIVACY</strong><a href="malang-crunch/privacy/">말랑크런치</a><a href="midnight-tiara/privacy/">자정의 티아라</a><a href="moonlight-atelier/privacy/">문라이트 아틀리에</a><a href="moon-fairy-waltz/privacy/">문 페어리 왈츠</a><a href="dalcom-nyamnyam/privacy/">달콤 냠냠 애니멀</a><a href="kpop/privacy/">케이팝 아이돌: 비트 가디언즈</a><a href="dokkaebi-han/privacy.html">도깨비: 한(恨)</a><a href="dokkaebi-han/delete-account.html">도깨비: 한(恨) 계정 삭제</a></nav>
 </body></html>
