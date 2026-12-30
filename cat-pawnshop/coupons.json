@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "coupons": [
+    {
+      "id": "open_dal2027",
+      "hash": "ec08007746591f97823355768b80f056ccb91e9cdd5c6e3069fc71f0e4efcd47",
+      "rewards": { "gold": 3000 },
+      "start": "",
+      "end": "2027-01-31T23:59:59+09:00",
+      "active": true
+    }
+  ]
+}
